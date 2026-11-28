@@ -5,6 +5,10 @@ Department of Information Technology, Dwarkadas J. Sanghvi College of Engineerin
 
 Presented at the **7th International Conference on Data Science and Applications (ICDSA 2026)**, VIT Mauritius, Pierrefonds, Mauritius, July 11–12, 2026 (Springer). See the [certificate of presentation](certificates/ICDSA_2026_Presentation_Certificate.pdf).
 
+<p align="center">
+  <img src="certificates/ICDSA_2026_Presentation_Certificate.png" alt="ICDSA 2026 Certificate of Presentation" width="600">
+</p>
+
 This repository contains a three-stage pipeline for Alzheimer's dementia screening on the DementiaBank Pitt Corpus (Cookie Theft picture description task):
 
 1. **Text-only:** DistilBERT on participant (`*PAR:`) utterances from CHAT transcripts.
